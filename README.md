@@ -39,6 +39,8 @@ _Libraries that make it easier to work with messages, text, etc._
 ## Utilities
 _Utilities that don't really belong in any other category._
 
+- [Hytale Java 25 SQLite Starter](https://github.com/gusikows5/hytale-java25-sqlite-starter) - Gradle 9 + Java 25 ShadowJar plugin template with unrelocated SQLite WAL setup and a zero-dependency JAR bytecode auditor.
+
 # Plugins
 
 ## Other
@@ -81,3 +83,4 @@ _Applications related to Hytale._
 _Miscellaneous tools._
 
 - [Hytale Models](https://www.blockbench.net/plugins/hytale_plugin) - A Blockbench plugin that adds support for Hytale.
+- [Hytale Pre-Flight Checker](https://github.com/gusikows5/hytale-preflight-checker) - Zero-dependency dedicated server diagnostics CLI and Java 25 plugin for checking AOT cache freshness, Assets.zip integrity, JSON syntax, and UDP 5520.
