@@ -81,3 +81,4 @@ _Applications related to Hytale._
 _Miscellaneous tools._
 
 - [Hytale Models](https://www.blockbench.net/plugins/hytale_plugin) - A Blockbench plugin that adds support for Hytale.
+- [HyCitadel Search](https://github.com/mariusghitulescu/hycitadel-extension) - Open-source browser extension (Chrome, Firefox, Edge) that searches Hytale items, recipes and mobs from the address bar (`hy iron sword`) or a toolbar popup.
